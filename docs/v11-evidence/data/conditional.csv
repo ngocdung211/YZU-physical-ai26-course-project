@@ -1,0 +1,13 @@
+TE,stage,entered,first_unmet,percent
+False,approach,300,0,0.0
+False,grasp,300,21,7.0
+False,lift,279,3,1.08
+False,transport,276,9,3.26
+False,placement,267,14,5.24
+False,release,246,0,0.0
+True,approach,300,0,0.0
+True,grasp,300,3,1.0
+True,lift,297,0,0.0
+True,transport,297,1,0.34
+True,placement,296,23,7.77
+True,release,266,0,0.0
